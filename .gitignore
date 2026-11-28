@@ -1,0 +1,10 @@
+build/
+*.unsigned
+*.aligned
+smali/
+smali2/
+x/
+classes*.dex
+*.log
+.rksky_session.json
+__pycache__/
