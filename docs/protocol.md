@@ -88,7 +88,7 @@ md5("P.8CGq@Wr~Vs]!4!" + "&" + sorted[uid=…, token=…, display_mode=2, pid=�
 
 ---
 
-## 5. 发评论的完整参数（实测抓包）
+## 5. 发评论的完整参数（实测）
 
 ```
 api_level=36&display_mode=2&os_version=iOS+26&channel=rtk&mid=7&pid=1630520
@@ -110,8 +110,6 @@ api_level=36&display_mode=2&os_version=iOS+26&channel=rtk&mid=7&pid=1630520
 | `os_info` | `V1__<ROM>__<版本>…`，识别不到用 `V1__unknown` |
 | `phone_model` / `device_name` | `BRAND_MODEL`，可加后缀 |
 
-> `403 缺少必传参数` 是服务端的**通用**参数错误文案，不带字段名——这是整个排查最耗时的地方，
-> 最终靠真实抓包 body 逐字段比对 + 反推 `key` 才定位到 `content` 的 base64。
 
 ---
 
